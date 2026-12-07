@@ -1,0 +1,1 @@
+# makefun-quantum-one-liner
